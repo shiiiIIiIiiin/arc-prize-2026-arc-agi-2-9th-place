@@ -8,6 +8,8 @@ ARC-AGI-3 → [arc-prize-2026-arc-agi-3](https://github.com/shiiiIIiIiiin/arc-pr
 
 公開リーダーボード **9位 / 3,543チーム**（77.36、チーム「S & M & N & S & Y」、金メダル圏内）
 
+チームの解法は Kaggle の writeup にまとめています → [9th Public LB Place Writeup](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/9th-public-lb-place-writeup)
+
 > プライベートリーダーボードの結果は 2026年12月4日に発表される予定です。
 
 ## 経緯
