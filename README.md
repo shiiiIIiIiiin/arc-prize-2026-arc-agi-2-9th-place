@@ -1,51 +1,32 @@
-# ARC Prize 2026 — ARC-AGI-2｜個人参加
+# ARC Prize 2026 — ARC-AGI-2
 
-[日本語](#日本語) | [English](#english)
+ARC Prize 2026 の **ARC-AGI-2** に参加しました（大阪公立大学、Kaggle: [shiiin9](https://www.kaggle.com/shiiin9)）。コンペは 2026年11月2日に終了しています。
 
----
+ARC-AGI-3 → [arc-prize-2026-arc-agi-3](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-3)
 
-## 日本語
+## 実績
 
-ARC Prize 2026 の **ARC-AGI-2** に、**個人で**参加しています（大阪公立大学、Kaggle: [shiiin9](https://www.kaggle.com/shiiin9)）。
+公開リーダーボード **9位 / 3,543チーム**（77.36、チーム「S & M & N & S & Y」、金メダル圏内）
 
-ARC-AGI-3 にはチームで参加しています → [arc-prize-2026-arc-agi-3](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-3)
+> プライベートリーダーボードの結果は 2026年12月4日に発表される予定です。
 
-### 実績
+## 経緯
 
-| 実績 | 時点 |
-|---|---|
-| 公開リーダーボード **全体最高17位**（52.08） | 2026-10-15 |
+初めは個人で参加しました。機械学習の経験がない状態から Claude Code を使って取り組み、GPU は Kaggle の無料枠だけを使いました。2026年10月15日に公開リーダーボードで17位（52.08）まで上がり、合併前の最後の提出（65.56）は当時19位で、金メダル圏まであと0.41点でした。締切の約1週間前に他のチームと合併し、最終的に9位で終えました。
 
-### リーダーボード
+## 個人で取り組んだこと
+
+1. テスト時学習の公開ノートブックから始めた（27.64）
+2. LLM だけで課題を解くハーネスを自作した（45.83）
+3. 会話の数とやり直しを増やした（52.08）
+4. 見直しと思考の上限を加えた（65.56）
+
+## リーダーボード
+
+**最終：9位**
+
+![ARC-AGI-2 の最終の公開リーダーボード。S & M & N & S & Y が9位、77.36点](images/arc-agi-2_lb_final_rank9.png)
+
+**合併前、個人で17位（2026-10-15）**
 
 ![ARC-AGI-2 の公開リーダーボード。2026-10-15 に「大阪公立大学 shiiin9」が17位、52.08点](images/arc-agi-2_lb_2026-10-15_rank17.png)
-
-### 解法について
-
-競技期間中のため、解法は公開しません。
-
-Claude Code と一緒に取り組んでいます。
-
----
-
-## English
-
-I compete **solo** in **ARC-AGI-2** of ARC Prize 2026 (Osaka Metropolitan University, Kaggle: [shiiin9](https://www.kaggle.com/shiiin9)).
-
-I compete in ARC-AGI-3 as part of a team → [arc-prize-2026-arc-agi-3](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-3)
-
-### Results
-
-| Result | Date |
-|---|---|
-| **Best rank: 17th overall** on the public leaderboard (52.08) | 2026-10-15 |
-
-### Leaderboard
-
-![ARC-AGI-2 public leaderboard on 2026-10-15: "大阪公立大学 shiiin9" 17th with 52.08](images/arc-agi-2_lb_2026-10-15_rank17.png)
-
-### About my solution
-
-The competition is still running, so I do not share anything about my solution.
-
-Built together with Claude Code.
